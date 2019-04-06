@@ -9,3 +9,9 @@ ASDF Spline, a very specific type of 3D spline: https://github.com/AudioSceneDes
 # Python
 
 The implementation in this repo: https://splines.readthedocs.io/en/latest/python-module.html
+
+# Rust
+
+https://github.com/Logicalshift/flo_curves
+
+https://github.com/linebender/kurbo
